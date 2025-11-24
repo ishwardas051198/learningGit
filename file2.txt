@@ -1,1 +1,2 @@
 this is file 2 for learnig git.
+this is my file
